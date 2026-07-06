@@ -1,0 +1,17 @@
+{
+    "id": "AmberAcornOrderRestore",
+    "name": "Amber Acorn Order Restore",
+    "display_name": "Acorn Restore",
+    "author": ["Blind"],
+    "description": "Restores joker order after Amber Acorn shuffles it.",
+    "prefix": "aaor",
+    "main_file": "main.lua",
+    "priority": 10000001,
+    "badge_colour": "FDA200",
+    "badge_text_colour": "FFFFFF",
+    "version": "1.0.0",
+    "dependencies": [
+        "Steamodded"
+    ],
+    "conflicts": []
+}
